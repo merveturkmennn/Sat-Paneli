@@ -1,0 +1,21 @@
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center; /* Yatayda ortalar */
+  align-items: flex-start; /* Yukarıdan başlasın */
+  min-height: 100vh;
+  background-color: #f0f2f5;
+}
+
+
+.cardStyle { 
+  border: 1px solid #ddd;
+  padding: 15px;
+  borderRadius: 8px;
+  marginBottom: 10px;
+  backgroundColor: #f9f9f9;
+  color: #333;
+  width: 100% ;
+  maxWidth: 400px;
+};
